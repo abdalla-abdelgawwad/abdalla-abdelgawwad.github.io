@@ -147,6 +147,9 @@
   .hero .pw { width: 100%; max-width: 520px; justify-self: center; filter: drop-shadow(0 0 28px rgba(64,224,208,0.55)) drop-shadow(0 0 70px rgba(64,224,208,0.25)); }
   .hero .pw .photo { filter: none; max-width: none; width: 100%; }
   @media (max-width: 480px) { nav .logo { font-size: 15px; letter-spacing: 1px; white-space: nowrap; } }
+  @media (max-width: 800px) { .hero .btn { display: block; box-sizing: border-box; width: 100%; max-width: 280px; margin: 0 auto 16px; padding-left: 0; padding-right: 0; text-align: center; } .hero .btn.ghost { margin-left: auto; margin-bottom: 0; } }
+  @media (min-width: 801px) and (max-width: 1100px) { nav .logo { white-space: nowrap; } .hero { grid-template-columns: minmax(0,1.1fr) minmax(0,0.9fr); } .hero h1 { font-size: clamp(46px, 6.6vw, 72px); } .hero h1 span { font-size: clamp(36px, 5.2vw, 56px); } .hero .kicker { letter-spacing: 3px; } }
+  @media (min-width: 801px) and (max-width: 920px) { nav ul { gap: 16px; } nav ul a { font-size: 12px; letter-spacing: 0.5px; } nav .logo { font-size: 15px; letter-spacing: 1px; } }
 </style>
 </head>
 <body>
@@ -164,7 +167,7 @@
 
 <section class="hero" id="home">
   <div class="text">
-  <div class="kicker">BIM Technical Engineer &middot; Aspiring BIM Software Developer</div>
+  <div class="kicker">BIM Architect &middot; Aspiring BIM Software Developer</div>
   <h1>ABDALLA <span>ABDELGAWWAD</span></h1>
   <p>"Hello, I'm Abdalla Abdelgawwad. Welcome to my portfolio, where I share my journey from BIM architecture into software development for the AEC industry."</p>
   <a class="btn" href="#contact">Contact me</a>
